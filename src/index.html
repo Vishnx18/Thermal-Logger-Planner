@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thermal Logger Planner · 010</title><style>/*style*/</style>
+<header><b>Thermal Logger Planner</b><small>010 / INSTRUMENTATION</small><button id="save">Export JSON</button></header>
+<main><small>IMPACT LAB &nbsp; / &nbsp; COOLDOWN</small><h1>When should the logger sample?</h1>
+<p>Choose a reading budget for the six seconds after the last impact. Compare the worst missed peak over 2,520 orders and three sensor time constants.</p>
+<section>
+<label>Readings <output id="count"></output><input id="budget" type="range" min="2" max="8" value="4"></label>
+<label>Lost readings<select id="loss"><option value="1">One</option><option value="0">None</option></select></label>
+<label>Worst case for<select id="mode"><option value="optimal">Optimized timing</option><option value="uniform">Even spacing</option></select></label>
+<label>Slowest sensor<select id="lag"><option value="1">1 second</option><option value="3">3 seconds</option></select></label>
+</section><div role="status" id="message">Computing schedules…</div>
+<div class="grid"><article class="scene"><small>LOGGER RISE · K ABOVE AMBIENT</small><h2 id="peak"></h2><div id="plot"></div>
+<div class="legend"><span>● Retained</span><span>● Lost</span><span>– – True peak</span></div></article>
+<article><small>MAXIMUM UNDERESTIMATE</small><h2>Missed temperature rise</h2><div id="chart"></div><small>SAMPLE TIMES AFTER SHUTDOWN · S</small><div class="path" id="path"></div><p id="details"></p></article></div>
+<article><small>WORST-CASE PULSE ORDER · ZERO-BASED IDS</small><p id="order"></p>Each even ID precedes its odd partner. The two schedules can have different worst cases.</article>
+<footer>AI-assisted simulation · 0.7 s between impulses · Candidate times every 0.4 s · First-order lag · No instrument calibration</footer></main>
+<script type="module">/*script*/</script></html>
