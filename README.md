@@ -22,3 +22,7 @@ Open dist/index.html. Switch between optimized and uniform worst cases. Increase
 
 ## Scope
 AI-assisted implementation and documentation. Fixed thermal network, synthetic pulses and discrete lag cases. No experimental calibration, safety guarantee or reuse licence. Source available for inspection.
+
+[Deployed source](https://github.com/Vishnx18/Thermal-Logger-Planner/commit/fd2a680f9d79261fad4c97914ef8d6f7674a2519) · [Report](docs/Report.md) · [Theory](THEORY.md) · [Verification](VALIDATION.md) · [Benchmarks](BENCHMARKS.md) · [Architecture](ARCHITECTURE.md) · [Learning](LEARN.md) · [Interview](INTERVIEW.md)
+
+![Optimized sampling with the 3.2 second reading lost](assets/study.png)
